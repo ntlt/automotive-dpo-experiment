@@ -1,0 +1,50 @@
+{
+  "purpose": "CPU feasibility pilot, stratified subset, not the full study",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "weights_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+  "device": "cpu",
+  "pytorch": "2.6.0+cpu",
+  "transformers": "4.48.3",
+  "peft": "0.14.0",
+  "seed": 42,
+  "sft_epochs": 2,
+  "dpo_epochs": 1,
+  "dpo_beta": 0.1,
+  "max_new_tokens": 768,
+  "n_preferences": 24,
+  "ids": {
+    "train": [
+      "TRAIN_0002",
+      "TRAIN_0021",
+      "TRAIN_0024",
+      "TRAIN_0041",
+      "TRAIN_0050",
+      "TRAIN_0055"
+    ],
+    "validation": [
+      "VALIDATION_0001",
+      "VALIDATION_0007",
+      "VALIDATION_0016",
+      "VALIDATION_0024",
+      "VALIDATION_0027",
+      "VALIDATION_0029"
+    ],
+    "test": [
+      "TEST_0000",
+      "TEST_0001",
+      "TEST_0005",
+      "TEST_0011",
+      "TEST_0012",
+      "TEST_0030"
+    ],
+    "ood": [
+      "OOD_0004",
+      "OOD_0008",
+      "OOD_0020",
+      "OOD_0027",
+      "OOD_0030",
+      "OOD_0032"
+    ]
+  }
+}

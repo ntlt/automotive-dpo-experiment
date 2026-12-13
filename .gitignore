@@ -1,0 +1,11 @@
+*.docx
+*.DOCX
+__pycache__/
+*.py[cod]
+.venv/
+.model_venv/
+.model_python/
+.model_hf_cache/
+.model_uv_cache/
+model_runs/**/models/
+*.log

@@ -1,0 +1,13 @@
+model,split,type,n,format,logic,era,bvc,truth_coverage,hallucination,suite_pass
+base,validation,ALL,6,0,0,0.0,0.0,0.0,0,0
+base,validation,SINGLE,2,0,0,0.0,0.0,0.0,0,0
+base,validation,AND,2,0,0,0.0,0.0,0.0,0,0
+base,validation,OR,2,0,0,0.0,0.0,0.0,0,0
+sft,validation,ALL,6,100,66.67,49.07,8.33,33.33,0,0
+sft,validation,SINGLE,2,100,100,66.67,16.67,50.0,0,0
+sft,validation,AND,2,100,0,25.0,0.0,12.5,0,0
+sft,validation,OR,2,100,100,55.56,8.33,37.5,0,0
+dpo,validation,ALL,6,83.33,33.33,66.67,25.0,41.67,0,0
+dpo,validation,SINGLE,2,100,100,100.0,33.33,75.0,0,0
+dpo,validation,AND,2,50.0,0,2.63,16.67,12.5,0,0
+dpo,validation,OR,2,100,0,97.37,25.0,37.5,0,0
